@@ -134,7 +134,7 @@ const AWAL = `(() => {
   async function mulaMain() {
     await p.click("#namaBebas"); await p.type("#namaBebas", "Aina", { delay: 150 }); await tunggu(450);
     await p.evaluate(() => { const x = document.querySelector('[data-ting="1"]'); if (x) x.click(); });
-    await tunggu(600); await p.click("text=Mula main"); await tunggu(2000);
+    await tunggu(600); await p.click("#murid .btn.penuh"); await tunggu(2000);
   }
   async function tatalKe(sel, ofset, ms) {
     await p.evaluate(({ sel, ofset }) => { const e = document.querySelector(sel); if (e) window.scrollTo({ top: e.getBoundingClientRect().top + scrollY - ofset, behavior: "smooth" }); }, { sel, ofset });
